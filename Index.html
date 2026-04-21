@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Communication assistée</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Communication assistée</h1>
+    <p class="intro">Grandes touches, catégories simples, lecture à voix haute.</p>
+
+    <section class="display" aria-live="polite">
+      <div class="display-label">Message en cours</div>
+      <div id="message" class="display-text">...</div>
+    </section>
+
+    <section class="top-actions">
+      <button id="speakBtn" class="action-btn speak">🔊 Lire</button>
+      <button id="keyboardToggleBtn" class="action-btn keyboard">⌨️ Clavier</button>
+      <button id="backBtn" class="action-btn back">↩️ Retour</button>
+      <button id="clearBtn" class="action-btn clear">🗑️ Effacer</button>
+    </section>
+
+    <section id="keyboardSection" class="keyboard-section hidden">
+      <h2 class="section-title">Clavier</h2>
+      <div id="keyboardContainer" class="keyboard-grid"></div>
+    </section>
+
+    <h2 id="screenTitle" class="section-title">Choisir une catégorie</h2>
+    <section id="buttonsContainer" class="grid"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
